@@ -2,6 +2,10 @@
 
 # Laravel Rust Translation Manager
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-translation-manager?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-translation-manager/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-translation-manager/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-translation-manager/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-translation-manager?style=flat-square)](LICENSE.md)
+
 Database translation overrides on top of JSON lang files for [Laravel for Rust](https://laravel.com/rust). Your lang files stay the source of truth. Any line can be overridden from the database, for example from an admin screen, without a deploy. When you want the overrides in the repo, export them back into the files.
 
 Rust port of [jeffersongoncalves/laravel-translation-manager](https://github.com/jeffersongoncalves/laravel-translation-manager).
