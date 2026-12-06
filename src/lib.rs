@@ -719,9 +719,10 @@ impl ServiceProvider for TranslationManagerServiceProvider {
     }
 
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.commands().add::<ScanCommand>();
         app.commands().add::<ExportCommand>();
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
