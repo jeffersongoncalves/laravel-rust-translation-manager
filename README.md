@@ -24,7 +24,7 @@ Laravel for Rust has no translator, so the PHP package's approach of wrapping th
 
 ```toml
 [dependencies]
-laravel-rust-translation-manager = { git = "https://github.com/jeffersongoncalves/laravel-rust-translation-manager" }
+laravel-rust-translation-manager = "0.2"
 ```
 
 The crate enables `laravel-rust`'s `database` feature. Your app picks the driver (`database-sqlite`, `database-mysql` or `database-postgres`).
