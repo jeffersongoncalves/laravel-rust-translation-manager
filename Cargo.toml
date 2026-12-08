@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-translation-manager"
+name = "jeffersongoncalves-laravel-rust-translation-manager"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Database translation overrides on top of JSON lang files for Lara
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-translation-manager"
 keywords = ["laravel", "translation", "i18n", "localization"]
+
+[lib]
+name = "laravel_rust_translation_manager"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
